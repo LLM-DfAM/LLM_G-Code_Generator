@@ -1,0 +1,49 @@
+{
+  "cad_generator": {
+    "software": "OpenSCAD (MCAD/involute_gears.scad)",
+    "template": "data_generation_config/gear_template.scad",
+    "design_parameter_ranges": {
+      "module_mm": [0.60, 1.20],
+      "teeth_count": [14, 19],
+      "bore_diameter_mm": [4.00, 10.00]
+    },
+    "fixed_geometry": {
+      "face_width_mm": 0.20,
+      "pressure_angle_deg": 20.0,
+      "mcad_clearance_mm": 0.20,
+      "fn_segments": 50
+    }
+  },
+  "slicer": {
+    "software": "OrcaSlicer 2.3.1",
+    "printer_profile": "Bambu Lab A1 0.4 nozzle",
+    "process_profile": "data_generation_config/orcaslicer_process_profile.json",
+    "filament_profile": "data_generation_config/orcaslicer_filament_profile.json",
+    "key_settings": {
+      "nozzle_diameter_mm": 0.40,
+      "layer_height_mm": 0.20,
+      "wall_loops": 1,
+      "top_shell_layers": 0,
+      "bottom_shell_layers": 0,
+      "sparse_infill_density": "0%",
+      "wall_generator": "arachne",
+      "enable_arc_fitting": true,
+      "elefant_foot_compensation_mm": 0.075,
+      "use_relative_e_distances": true,
+      "resolution_mm": 0.03,
+      "nozzle_temperature_c": 220,
+      "bed_temperature_c": 65
+    },
+    "cli_example": "OrcaSlicer --load-settings 'Bambu Lab A1 0.4 nozzle.json;orcaslicer_process_profile.json' --load-filaments 'orcaslicer_filament_profile.json' --slice 0 --outputdir <output_dir> <input_gear.stl>"
+  },
+  "dataset_splits": {
+    "total_samples": 5898,
+    "train": 5310,
+    "validation": 294,
+    "test": 294,
+    "object_start_marker": "; start printing object, unique label id: 15",
+    "object_stop_marker": "; stop printing object, unique label id: 15",
+    "prompt_end_token": "<|endofprompt|>",
+    "sample_end_token": "<|endoftext|>"
+  }
+}

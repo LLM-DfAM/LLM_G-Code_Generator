@@ -1,0 +1,12 @@
+# Tested with Python >= 3.10 (evaluate_gear_geometry.py supports Python >= 3.9)
+torch>=2.2.2
+datasets>=4.2.0
+transformers>=4.57.1
+peft>=0.17.1
+tqdm>=4.67.1
+numpy>=1.26.0
+scipy>=1.11.0
+shapely>=2.0.7
+# Optional dependencies for fine-tuning acceleration and logging:
+# liger-kernel>=0.5.0
+# wandb>=0.16.0

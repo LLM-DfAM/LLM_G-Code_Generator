@@ -1,0 +1,23 @@
+{
+  "type": "process",
+  "name": "0.20mm Standard @BBL A1",
+  "inherits": "fdm_process_bbl_0.20",
+  "from": "system",
+  "setting_id": "GP079",
+  "instantiation": "true",
+  "description": "Single-layer contour slicing profile for parametric spur-gear G-Code dataset generation.",
+  "default_acceleration": "6000",
+  "elefant_foot_compensation": "0.075",
+  "travel_speed": "700",
+  "compatible_printers": [
+    "Bambu Lab A1 0.4 nozzle"
+  ],
+  "brim_type": "no_brim",
+  "skirt_loops": "0",
+  "wall_loops": "1",
+  "bottom_shell_layers": "0",
+  "top_shell_layers": "0",
+  "sparse_infill_density": "0%",
+  "resolution": "0.030",
+  "enable_arc_fitting": "1"
+}
